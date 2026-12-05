@@ -20,3 +20,8 @@ Trade-nya nyata dan spesifik: long BTC dengan leverage 25x di kisaran $59.700 pa
   **Kenapa kalah:** Tajam dan lucu, tapi "before your coffee gets cold" adalah kiasan generik — tidak memberi fakta baru yang sekuat punchline volume-event di baris terpilih, dan tidak menyebut jam trade-nya.
 - **B:** "You, 2 a.m., about to long BTC at $59,700 with 25x leverage — don't. It dumps 15% to $50,855 by morning and wipes you before your coffee's cold." (144 karakter)
   **Kenapa kalah:** Alamat ke past self-nya kuat ("You, 2 a.m."), tapi ending-nya sama generiknya dengan A dan tidak punya twist kedua; baris terpilih menang di kriteria 3 dan 4 karena punya dua lapis rasa sakit (likuidasi + volume tidak dihitung).
+
+## Execution notes
+
+- Guard validasi ditambahkan pada revisi (sesi ke-2): `validate_line()` menolak menulis output bila baris bukan tepat satu baris, panjangnya di luar 1–280 karakter, atau hanya whitespace — teks baris yang dinilai tidak berubah.
+
